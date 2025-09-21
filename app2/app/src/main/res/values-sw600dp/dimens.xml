@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <!-- Margens maiores para telas médias (tablet) -->
+    <dimen name="margin_horizontal">32dp</dimen>
+    <dimen name="margin_vertical">20dp</dimen>
+
+    <!-- Tamanhos de texto ajustados -->
+    <dimen name="text_size_title">24sp</dimen>
+    <dimen name="text_size_input">18sp</dimen>
+
+    <!-- Altura de botão maior -->
+    <dimen name="button_height">56dp</dimen>
+
+    <dimen name="margin_small">12dp</dimen>
+    <dimen name="margin_medium">20dp</dimen>
+    <dimen name="margin_large">32dp</dimen>
+    <dimen name="text_size_title">28sp</dimen>
+</resources>
